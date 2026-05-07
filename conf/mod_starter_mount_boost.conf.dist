@@ -1,0 +1,38 @@
+#
+# Copyright (C) 2016+ AzerothCore <www.azerothcore.org>, released under GNU AGPL v3 license.
+#
+
+[worldserver]
+
+########################################
+# Starter Mount Boost
+########################################
+#
+#    StarterMountBoost.Enable
+#        Description: Enable starter riding, race starter mount learning, and speed handling.
+#        Default:     0 - Disabled
+#                     1 - Enabled
+#
+#    StarterMountBoost.GroundMultiplier
+#        Description: Multiplies the player's current mounted ground-speed baseline.
+#        Default:     1.5625
+#
+#    StarterMountBoost.FlyingBonusPercent
+#        Description: Adds this extra percentage over the player's current flying-mount baseline speed.
+#        Default:     150
+#
+#    StarterMountBoost.OutOfCombatUnmountedMultiplier
+#        Description: Multiplies the player's current unmounted out-of-combat run-speed baseline.
+#        Default:     1.0
+#
+#    StarterMountBoost.ApplyToPlayerbots
+#        Description: Allow the module to apply to playerbots.
+#        Default:     0 - Disabled
+#                     1 - Enabled
+#
+
+StarterMountBoost.Enable = 1
+StarterMountBoost.GroundMultiplier = 3.5
+StarterMountBoost.FlyingBonusPercent = 400
+StarterMountBoost.OutOfCombatUnmountedMultiplier = 2.0
+StarterMountBoost.ApplyToPlayerbots = 0
